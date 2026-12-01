@@ -1,7 +1,7 @@
 (* hw1.ml
  * Natural numbers in Jelly notation
  *
- * Programmer: Mayer Goldberg, 2027
+ * Programmer: Mayer Goldberg Dvir Margaglit, 2027
  *)
 
 #use "/home/gmayer/work/lang/ocaml/pc.ml";;
