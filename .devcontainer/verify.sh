@@ -17,6 +17,8 @@ for tool in bash gcc g++ gdb make nasm ld as objdump pkg-config git curl wget \
     command -v "$tool" >/dev/null
 done
 
+(cd -- "$(dirname -- "${BASH_SOURCE[0]}")/.." && ocaml hw1.ml)
+
 scratch=$(mktemp -d)
 trap 'rm -rf -- "$scratch"' EXIT
 cd "$scratch"
