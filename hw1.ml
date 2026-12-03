@@ -4,7 +4,7 @@
  * Programmer: Mayer Goldberg Dvir Margaglit, 2027
  *)
 
-#use "/home/gmayer/work/lang/ocaml/pc.ml";;
+#use "pc.ml";;
 
 exception X_not_yet_implemented of string;;
 
